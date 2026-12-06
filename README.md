@@ -22,4 +22,4 @@ Median, population standard deviation, MAD-based lower threshold, centered rolli
 The optional download script requires Lightkurve (`python -m pip install lightkurve`) and internet access; the bundled data make downloading unnecessary for the app.
 
 ## Development
-AI assistance was used in code development and explanation. Review the code, methods and validation before presenting.
+AstroExplorer was developed as a student hackathon project using Python, Pandas, NumPy, Plotly and Streamlit. The development process included database configuration, astronomical data acquisition, mathematical analysis, debugging, testing and web deployment, with AI-assisted coding and technical support.
